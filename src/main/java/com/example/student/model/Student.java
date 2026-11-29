@@ -16,7 +16,7 @@ public class Student {
     private String name;
     @Column(name = "surname")
     private String surname;
-    @Column(name = "phone_number")
+    @Column(name = "phone")
     private String phoneNumber;
     @Column(name = "email")
     private String email;

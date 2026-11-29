@@ -17,8 +17,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 @SpringBootTest(properties = {
         "spring.datasource.hikari.schema=students_test_schema",
         "spring.datasource.hikari.connection-init-sql=CREATE SCHEMA IF NOT EXISTS students_test_schema;",
-        // таблицы в тестовой схеме создаются заново при запуске тестов и удаляются в конце
-        "spring.jpa.hibernate.ddl-auto=create-drop"
+        // Liquibase применяет миграции в отдельной тестовой схеме.
+        "spring.jpa.hibernate.ddl-auto=validate"
 })
 @Transactional
 public abstract class IntegrationTestBase {

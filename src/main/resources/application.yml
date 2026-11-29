@@ -6,8 +6,10 @@ spring:
     allow-circular-references: true
   application:
     name: student
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yaml
   jpa:
-    hibernate.ddl-auto: update
+    hibernate.ddl-auto: validate
   datasource:
     url: jdbc:postgresql://localhost:5432/students_bd
     username: postgres
