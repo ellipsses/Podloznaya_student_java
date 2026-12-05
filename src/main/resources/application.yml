@@ -18,3 +18,15 @@ spring:
       schema: students_schema
       connection-init-sql: CREATE SCHEMA IF NOT EXISTS students_schema;
       connection-timeout: 10000
+
+logging:
+  level:
+    root: INFO
+    com.example.student: INFO
+  file:
+    name: logs/student.log
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB
+      max-history: 7
+      total-size-cap: 100MB
